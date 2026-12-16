@@ -1,0 +1,60 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - files/
+  render:
+    - index.qmd
+    - syllabus.qmd
+    - schedule.qmd
+    - assignments.qmd
+    - guides/reading-scholarly-work.qmd
+    # slides are not rendered or linked until reviewed and built out:
+    # - "slides/*.qmd"
+    # no per-session pages: slides and worksheets are linked from schedule.qmd (In class · due)
+    # teaching-notes/, handouts/, _archive/, _edit/, and _print/ are intentionally never rendered
+
+website:
+  title: "INTL-I 347: Global Economic Governance"
+  description: "Sarah Bauerle Danzman | Indiana University | Spring 2027"
+  site-url: "https://sarah-bd.github.io/intl347/"
+  page-navigation: true
+  back-to-top-navigation: true
+  navbar:
+    background: primary
+    pinned: true
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "Syllabus"
+        href: syllabus.qmd
+      - text: "Schedule"
+        href: schedule.qmd
+      - text: "Assignments"
+        href: assignments.qmd
+      - text: "Guides"
+        menu:
+          - text: "How to Read Scholarly Work"
+            href: guides/reading-scholarly-work.qmd
+    tools:
+      - icon: envelope
+        href: mailto:sbauerle@iu.edu
+        text: Email
+  page-footer:
+    left: "INTL-I 347 · Spring 2027 · Prof. Sarah Bauerle Danzman"
+    center: "Content licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)"
+    right: "Hamilton Lugar School of Global and International Studies · Indiana University"
+
+format:
+  html:
+    theme:
+      - cosmo
+      - theme.scss
+    toc: true
+    toc-depth: 3
+    toc-title: "On this page"
+    link-external-newwindow: true
+    smooth-scroll: true
+
+execute:
+  freeze: auto

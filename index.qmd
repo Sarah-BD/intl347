@@ -1,0 +1,55 @@
+---
+pagetitle: "INTL-I 347: Global Economic Governance"
+toc: false
+---
+
+::: {.hero-banner}
+# Global Economic Governance
+
+::: {.subtitle}
+Understanding how, why, and to whose benefit global economic exchange is governed.
+:::
+
+::: {.course-details}
+INTL-I 347 • Spring 2027<br>
+Indiana University • Hamilton Lugar School<br>
+January 11 – April 28, 2027
+:::
+:::
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+## Instructor
+
+**Professor Sarah Bauerle Danzman** (Prof. BD)<br>
+{{< fa envelope >}} <sbauerle@iu.edu><br>
+{{< fa location-dot >}} Office: GISB 1013<br>
+{{< fa clock >}} Office hours: M/W 8–9:30 am and 2:15–3:15 pm; Tuesdays 2–3:15 pm; and by appointment
+
+:::
+
+::: {.g-col-12 .g-col-md-6}
+## Course Details
+
+**When:** Mondays & Wednesdays, 9:35–10:50 am<br>
+**Where:** GISB 0003<br>
+**Term:** January 11 – April 28, 2027; final exam during finals week (May 3–7)<br>
+**Canvas:** licensed readings, announcements, and grades
+
+:::
+
+:::
+
+---
+
+## About This Course
+
+There is no world government, yet the world economy runs on rules. This course asks where those rules came from; whether, when, and how they change states' behavior, and why global economic governance today is under acute strain.
+
+
+---
+
+## Acknowledgments
+
+The website design is inspired by [Andrew Heiss](https://www.andrewheiss.com/)'s course websites.

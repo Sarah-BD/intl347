@@ -1,0 +1,162 @@
+---
+title: "Syllabus"
+subtitle: "INTL-I 347: Global Economic Governance · Spring 2027"
+toc: true
+---
+
+[{{< fa file-pdf >}} Download the full syllabus (PDF)](files/INTL-I347_Spring2027_Syllabus.pdf){.btn .btn-outline-primary .btn-sm role="button"} &nbsp; Meeting times, office hours, and contact information are on the [course home page](index.qmd).
+
+---
+
+## Course description
+
+There is no world government, yet the world economy has many rules: rules about tariffs and trade disputes, exchange rates and emergency lending, bank capital, sovereign debt, investment, taxation, and energy. Some of these rules are highly formalized and multilateral in nature (e.g., trade law under the WTO), while other rules are informal and club-based (e.g., the Paris Club for sovereign debt settlement). This course asks where those rules and the institutions that administer them came from, how they are designed, the conditions under which they discipline state behavior, and why so many of them are now under strain.
+
+To answer these questions, this course traces the historical arc of states' varying attempts to institutionalize international cooperation, applying core theories of cooperation and conflict to better understand these outcomes. We begin with the problem of cooperation and with the 1930s, when the world economy was characterized by conflict more than cooperation and when an economic downturn in the United States became a global Great Depression. We then study the Bretton Woods bargain that was constructed as World War II was ending and the governance regimes it produced — the GATT and WTO, the IMF and World Bank, and the rules of global finance. We consider two competing accounts of how these regimes were constructed: Kindleberger's and Keohane's arguments about hegemony and cooperation, and Susan Strange's critique that regime analysis elides the key question of who benefits from these cooperative arrangements. The last units take up newer areas of governance where cooperative pathways are less certain (investment, investment security, development finance, critical minerals, and artificial intelligence) and the current fragmentation of the Bretton Woods order. Throughout the semester, you will also represent a country in a simulated G20 under the United Kingdom's 2027 presidency, negotiating in sherpa meetings on China's industrial overcapacity, global imbalances, and the governance of artificial intelligence, and ending with a leaders' summit.
+
+## Aims & outcomes
+
+By the end of this course you will be able to:
+
+- Explain why states that would benefit from cooperation often fail to achieve it, and how international institutions can help overcome these cooperation challenges.
+- Understand and explain core technical elements of international economic exchange, such as why trade is considered welfare-improving, how exchange rates work, and what concessional finance is.
+- Describe the origins, design, and current condition of the major institutions of global economic governance: the WTO, the IMF, the World Bank and other development banks, the G20, and the bodies that govern financial, investment, critical-minerals, and emerging artificial-intelligence rules.
+- Compare competing explanations of where international regimes come from and why they persist or fragment — hegemonic stability, institutionalism, and structural power — and apply them to specific institutions.
+- Evaluate evidence on whether institutions change state behavior, for example whether WTO membership increases trade or IMF conditionality aids recovery.
+- Write clear, concise memos that diagnose a governance problem and recommend a course of action to a specific decision-maker, or that answer an analytic question with an argument and evidence.
+- Represent a country's interests in a multiparty negotiation over the course of a semester and assess the trade-offs in the outcome.
+- Develop through practice core competencies of a liberal arts education, all of which are general-purpose skills that are highly transferable to a range of career outcomes. These core competencies are plentiful. My pedagogy focuses mainly on the development of the following:
+    - the ability to read, understand, critique, and synthesize complex texts;
+    - the ability to communicate these ideas clearly through written and oral forms of communication;
+    - the ability to sharpen understanding in community, learning from peers while also practicing skills of reasoned and civil debate; and
+    - the ability to be a productive member of a professional environment through understanding when and how to appropriately ask for assistance when needed, while also demonstrating a bias toward finding information independently and taking personal responsibility for your learning.
+
+### IU General Education: Social & Historical Studies and World Culture
+
+This course is not designated as fulfilling an IU CASE gen ed requirement. Nonetheless, the course addresses the IU General Education Social and Historical Studies outcomes and the World Culture attribute outcome:
+
+- **S&H: Demonstrate knowledge of major concepts, theoretical perspectives, empirical patterns, or historical contexts within one or more social, cultural, or historical domains.** You will learn the main theories of international cooperation and regimes (cooperation under anarchy, hegemonic stability, institutionalism, structural power) and the history of global economic governance, from the collapse of the 1930s through Bretton Woods to today's fragmentation.
+- **S&H: Apply critical thinking to illustrate, interpret, or explain social, cultural, or historical perspectives or phenomena.** In the policy memos, exam essays, and debates, you will use these theories to explain why specific institutions were created, why some persist and others have deteriorated, and how a decision-maker should approach institutional reform.
+- **S&H: Identify and understand at least one method of inquiry used in social science or historical research.** The readings use game-theoretic reasoning, historical case analysis, statistical tests of institutional effects (for example, whether WTO membership increases trade), and original datasets that code national policies. We ask what each approach can and cannot tell us about how states, firms, and international organizations act.
+- **World Culture: Explain how world cultures, issues, or processes inform or are shaped by human behaviors, social structures, or material factors.** You will explain how global institutions and processes (trade rules, IMF lending and conditionality, sovereign debt, investment rules, critical-minerals supply chains, and the emerging governance of artificial intelligence) shape and are shaped by the choices of governments, firms, and social movements, by the distribution of power among states, and by material factors such as oil, debt burdens, and capital flows. The G20 simulation applies this directly: delegations from the G7, Korea, and the BRICS bargain over overcapacity, global imbalances, and AI.
+
+## How this course works
+
+This is an **in-person course** with no laptops except for testing and no generative AI (see the policies below). Each session opens with a question, and we discuss the assigned readings to answer it; bring physical copies of the readings and your notes. I lecture briefly to set up the history and the debate, and the rest of class is discussion and short exercises: games, structured debates, case comparisons, and three "sherpa" meetings of a simulated G20. Along the way we build skills in taking and organizing synthetic notes on academic writing. Each assignment is described on the [assignments page](assignments.qmd), and every date is on the [schedule](schedule.qmd).
+
+---
+
+## Measurement of progress
+
+| Component | Weight |
+|---|---|
+| In-class memos (3 × 9%) | **27%** |
+| Final exam | **25%** |
+| Midterm exam | **20%** |
+| Participation & in-class exercises | **15%** |
+| G20 simulation | **10%** |
+| Community participation | **3%** |
+| **Total** | **100%** |
+
+### Grading scale
+
+| Grade | Range | | Grade | Range |
+|---|---|---|---|---|
+| A+ | ≥ 97% | | C+ | [77, 80) |
+| A | [93, 97) | | C | [73, 77) |
+| A− | [90, 93) | | C− | [70, 73) |
+| B+ | [87, 90) | | D+ | [67, 70) |
+| B | [83, 87) | | D | [63, 67) |
+| B− | [80, 83) | | D− | [60, 63) |
+| | | | F | < 60 |
+
+Assignments lose a half-letter grade (5%) for each day late unless you have been granted an extension in advance or have extenuating circumstances. In-class work cannot be submitted late; see the make-up policy below.
+
+### Grading philosophy
+
+Grades are necessary but imperfect assessments of achievement at a moment in time — not a judgment of your worth, character, or potential. I do not entertain requests to "round up" or for ad-hoc extra credit. At the end of the term, if you are within 0.5% of the next higher letter grade **and** have turned in all assignments on time, I will round up; if you have not been timely, I will not. If you email asking for a boost, I will not provide one. If you're concerned about your grade, come to office hours early — the period between the last class and final grade submission is not an appropriate time to discuss grades, except for a potential grading error.
+
+---
+
+## Course policies
+
+### Device policy: laptops for testing only
+
+This is a **device-free classroom, except for testing.** Outside of graded in-class writing, laptops, tablets, and phones are closed and put away for the whole class period, every session. Bring printed copies of the readings and your notes so that our discussion can be precise and rigorous. Bring paper and pen to take notes!
+
+**Graded in-class assessments** — the three memos, the G20 cable, the midterm, and the final exam — are completed on your laptop in **Respondus LockDown Browser** through Canvas. LockDown Browser blocks other applications and websites for the duration of the exercise, so the only things you may use are the ones the assignment allows on paper (for example, your printed readings and handwritten notes). On those days (marked on the schedule):
+
+- Bring a **fully charged laptop** with LockDown Browser installed and tested before the first graded exercise. Canvas has a short practice quiz for this.
+- Laptops come out when the exercise begins and are put away after you submit your assignment.
+- If you do not have a laptop that runs LockDown Browser, tell me in the first week; IU has loaner options and we will arrange for you to obtain one.
+
+I hold this policy because the course depends on discussion, analytic worksheets, and negotiation, and all of these activities are more effective when everyone can provide their full attention to the course material. Using LockDown Browser for in-class writing allows students to more easily write (and me to more easily understand their writing) while also ensuring that all writing is your own work rather than produced with LLMs.
+
+- **Accommodations.** If you have an Accessible Educational Services (AES) accommodation that calls for a device, it takes precedence over my general policy; send me your AES letter in the first week of the semester and we will discuss how to modify my device policy to accommodate your needs. Note that accommodations are not blank checks for bad behavior. If you abuse your accommodations by using a device for other purposes during class, I reserve the right to revoke the device accommodation.
+- **Other exceptions.** If any other activity calls for a device, I will say so in advance.
+- **Enforcement.** If I see a device out outside a testing window, or anything other than LockDown Browser during one, I will ask you to put it away. If I have to ask a second time, you will be asked to leave for the rest of class and will receive no participation credit and no credit for any in-class work that day.
+- **Printing.** Readings are posted as PDFs on Canvas. If the cost of printing is a barrier, tell me early and we will find a solution.
+
+### Generative AI policy
+
+**Generative AI tools (ChatGPT, Claude, Gemini, Copilot, and similar) may not be used for any work in this course, except where an assignment explicitly permits a specific use.** That includes using them to summarize or "read" assigned readings for you. Practicing how to read complex texts for comprehension, critique, and synthesis is a core learning objective of the course.
+
+There is one exception to this general policy:
+
+- **The G20 country brief and the redlines on the draft declaration** (prepared outside class). You may use generative AI to help research your country's position — for example, to locate public statements, data, and official documents. You may not use it to draft or rewrite any part of either document. You are responsible for verifying everything against the original source; these tools often invent sources and misstate facts with complete confidence, and an invented or misstated source in your work is your error rather than your AI assistant's. Each document must end with a short AI-use note stating which tools you used and for what, or that you used none.
+
+The policy memos, the cable, the exams, and the sherpa meetings and summit themselves are AI-free. If you are ever unsure whether a particular use is permitted, ask first. Unpermitted or undisclosed use violates the IU Code of Student Rights, Responsibilities, and Conduct.
+
+### Attendance and make-ups
+
+Attendance is expected at every session and is part of participation; it matters most on memo days and on the sherpa meeting and summit days, when the other delegations depend on you. If you will miss a memo, the midterm, the final exam, a sherpa meeting, or the summit, contact me **before** class. Make-ups are offered for illness, documented emergencies, university-excused absences, and approved religious observances. However, make-ups are scheduled at my convenience and with speed. That is, you will need to complete the make-up quickly and at at time that works with my schedule. It is your responsibility to arrange a make-up. I will not run after you and the opportunity will disppear a week after the initial absence.
+
+### Intellectual diversity
+
+Global economic governance is contested ground — over whether the institutions serve rich countries or poor ones, whether conditionality helps or harms recipient countries, and whether the post-1945 order is worth preserving, reforming, or abandoning. Course materials present a variety of arguments, and connections to current events will arise often. The course is designed for thoughtful, reasoned debate. Four rules help ensure differences of opinion are productive rather than destructive:
+
+1. Frame disagreements as debates rather than conflicts.
+2. Argue as if you are right, but listen as if you are wrong.
+3. Make the most respectful interpretation of the other person's perspective.
+4. Acknowledge where you agree with others and what you've learned from peers with whom you differ.
+
+### Accommodations for religious observances
+
+IU respects the right of all students to observe their religion. If you require accommodations for a religious observance, submit a request by the end of the second week (a separate request per absence). I will approve these provided they're filed within the first two weeks, and you'll have an opportunity to make up missed work.
+
+### Email & office hours
+
+Reserve email for clarifying questions or scheduling; office hours are for substantive questions and grade discussions. I try to respond within one business day. Office hours are also a chance for me to get to know you — which works to your advantage (I write much better recommendation letters for students I know). Arrive with specific questions.
+
+### Re-grading requests
+
+After graded material is returned, I maintain a **48-hour reflection period** before discussing grades. When I re-examine work with fresh eyes, I reserve the right to assign a grade lower than the original if appropriate.
+
+### Honor code
+
+As an IU student you are expected to adhere to the Code of Student Rights, Responsibilities, and Conduct. Submitting work with your name on it signifies it is yours unless otherwise cited. Suspected violations are handled per University policy and reported to the Dean of Students.
+
+---
+
+## Student resources
+
+::: {.info-box}
+### {{< fa heart >}} Counseling & Psychological Services (CAPS)
+24/7 crisis line: **812-855-5711** (option 1). Schedule a visit through the same number.
+:::
+
+::: {.info-box}
+### {{< fa universal-access >}} Accessible Educational Services (AES)
+Establish disability-related accommodations through AES as early as possible — services are confidential, take time to set up, and are not retroactive.
+:::
+
+::: {.info-box}
+### {{< fa shield-halved >}} Title IX & nondiscrimination
+IU prohibits sexual misconduct and discrimination. I am required to report disclosures of potential sexual misconduct to the campus Title IX Coordinator. Confidential support is available; learn more at [stopsexualviolence.iu.edu](https://stopsexualviolence.iu.edu).
+:::
+
+---
+
+## Course materials
+
+There is **no required textbook.** Every reading is linked from the [schedule](schedule.qmd); readings that require a library license are also posted on [Canvas](https://canvas.iu.edu).

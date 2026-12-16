@@ -1,0 +1,98 @@
+---
+title: "Assignments & Assessment"
+subtitle: "What you'll do and how you'll be evaluated"
+toc: true
+---
+
+Grade weights, the grading scale, and the device, AI, and late-work policies are in the [syllabus](syllabus.qmd); every due date is on the [schedule](schedule.qmd). This page describes how to complete each assignment.
+
+::: {.assignment-card}
+### {{< fa file-lines >}} In-class memos (27%)
+
+::: {.assignment-meta}
+**Format:** Written in class in LockDown Browser (about 35 minutes, or the full session for memo 2); you may use your printed readings and handwritten notes
+:::
+
+The memos are a mix of applied policy recommendations and analytic assessments of the course's core ideas.
+
+**Memos 1 and 3 are policy memos tied to the G20 simulation.** Each gives you a decision-maker and asks you to recommend a course of action. Memo 1 is addressed to your own G20 head of government: what line should your country take on China's industrial overcapacity at the first sherpa meeting? Memo 3 asks you to advise your government on what to do next, given how the summit went. A strong policy memo:
+
+- states the recommendation up front, in a sentence or two;
+- diagnoses the governance problem using the course's concepts (cooperation problems, regime design, hegemony, structural power);
+- uses specific evidence from the readings and class;
+- weighs at least one serious alternative and explains why you rejected it; and
+- is written for a busy reader: short paragraphs, plain language, no filler.
+
+**Memo 2 is an analytic memo.** It asks a scholarly question about the money and finance unit. I will circulate the exact question ahead of time so that you can think about it and develop an outline that you can reference while writing. A strong analytic memo:
+
+- states a clear thesis that answers the question, in the first paragraph;
+- explains the relevant arguments from the readings accurately and in your own words;
+- supports your thesis with specific evidence from the readings and class;
+- takes on the strongest counterargument and explains why your answer holds up; and
+- is organized around your argument, not as a summary of the readings.
+
+For the policy memos, the [Harvard Kennedy School policy-memo guidance](https://policymemos.hks.harvard.edu/) is a good model of the genre. I will hand out a grading rubric and a model of each kind of memo before the first one is due, and we debrief each memo in class after it is returned.
+:::
+
+::: {.assignment-card}
+### {{< fa scroll >}} Midterm exam (20%)
+
+::: {.assignment-meta}
+**Coverage:** Units I–III<br>
+**Format:** Identifications and short answers, plus one essay chosen from two prompts · closed book · LockDown Browser
+:::
+:::
+
+::: {.assignment-card}
+### {{< fa scroll >}} Final exam (25%)
+
+::: {.assignment-meta}
+**Coverage:** Cumulative: the whole course, weighted evenly across units<br>
+**Format:** Same structure as the midterm but longer, with a culminating essay question · closed book · LockDown Browser
+:::
+:::
+
+::: {.assignment-card}
+### {{< fa handshake >}} G20 simulation (10%)
+
+**The scenario.** The class is the G20 under the United Kingdom's 2027 presidency, preparing for the leaders' summit. Each student represents one delegation: the United Kingdom, the United States, China, the European Union, Japan, Korea, India, Brazil, Indonesia, or South Africa. (If enrollment differs, I will adjust the roster in the first week.) The presidency, played by me, chairs the meetings and coordinates input on the draft declaration.
+
+**The work.** Over the semester the delegations negotiate on three tracks, each after the unit that prepares it: responses to industrial overcapacity (after the trade unit), global imbalances (after the money and finance unit), and the governance of artificial intelligence (after our guest session on AI). Because the AI track follows the guest session by two days, the presidency posts a draft AI text, with the open questions in brackets, by April 5; at the guest session each delegate brings two questions their government needs answered before the sherpa meeting. For imbalances, the G7-plus-Korea delegations and the BRICS delegations first meet in separate caucuses. Each sherpa meeting ends with draft communiqué language, with the remaining disagreements in brackets. After the third meeting, the presidency circulates a single draft declaration, each delegation submits written redlines, and the summit works through what is still in brackets.
+
+**Grading.**
+
+| Part | Weight of final grade | What I'm looking for |
+|---|---|---|
+| Country brief (2–3 pages) | 3% | An accurate account of your country's interests, constraints, coalitions, and red lines on all three tracks (the AI section can be a single paragraph), with evidence from the readings and official sources |
+| Cable to your government (1 page, in class) | 2% | An accurate report of what your real counterparts said during the IMF–World Bank Spring Meetings (April 12–18), and a clear judgment about what it means for your position |
+| Redlines on the draft declaration | 2% | Specific proposed changes to the text, each tied to your country's interests, with a clear sense of what you can concede and what you cannot |
+| Negotiation (sherpa meetings and summit) | 3% | Staying in role; using the course's concepts; building coalitions; making and responding to proposals; individual contribution, informed by a short peer assessment |
+
+For the country brief and redlines, the [G20 Research Group](https://g20.utoronto.ca/) at the University of Toronto archives every G20 summit and ministerial document.
+
+The one-page position notes for sherpa meetings 2 and 3 are not graded separately; they count toward participation, and they let your delegation be represented if you must miss a meeting.
+
+The country brief and redlines are the one place the [generative AI policy](syllabus.qmd#generative-ai-policy) allows limited use, for research only.
+:::
+
+::: {.assignment-card}
+### {{< fa comments >}} Participation & in-class exercises (15%)
+
+Participation is evaluated across the term on:
+
+- Attending every session, on time and prepared, with the readings in hand
+- Contributing comments and questions that engage the readings and your classmates
+- In-class exercises (games, debates, case comparisons) and the position notes for sherpa meetings 2 and 3
+- Following the course device policy (that is, keeping your devices away)
+:::
+
+::: {.assignment-card}
+### {{< fa calendar-check >}} Community participation (3%)
+
+Attend **three University-sanctioned academic events** (in person or virtual) over the semester — or equivalent events at other universities, think tanks, or organizations. Each event counts for 1% of your final grade. CALL OUT MEETINGS, NETWORKING EVENTS, AND OTHER SOCIAL ACTIVITIES DO NOT COUNT. THERE MUST BE AN INTELLECTUAL COMPONENT TO YOUR EVENT.
+
+::: {.assignment-meta}
+**Deadline:** Submit an event attendance form (Canvas) within **one week** of each event<br>
+**Note:** If you face barriers to attending extracurricular events (such as due to being a student athlete, a non-traditional student with extensive family obligations, or a student juggling school with substantial work hours), let me know early so that we can find an alternative way for you to fulfill this obligation.
+:::
+:::
